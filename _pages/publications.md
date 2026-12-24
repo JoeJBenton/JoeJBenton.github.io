@@ -19,7 +19,7 @@ I work on AI alignment and pacing assessments at [METR](https://metr.org/), an i
 
 ## Publications
 
-[Diffuse AI Control on Fuzzy Tasks](https://arxiv.org/abs/2606.08892). Mikhail Terekhov, Caglar Gulcehre, Vivek Hebbar, **Joe Benton**. *arXiv preprint arXiv:2606.08892*, 2026.
+[Diffuse AI Control on Fuzzy Tasks](https://arxiv.org/abs/2606.08892). Mikhail Terekhov, Caglar Gulcehre, Vivek Hebbar, **Joe Benton**. _Advances in Neural Information Processing Systems_, 2026.
 
 [Faithfulness as Information Flow: Evaluating and Training Faithful Chain-of-Thought Reasoning](https://arxiv.org/abs/2605.24286). Jinghan Jia, **Joe Benton**, Eric Easley. *arXiv preprint arXiv:2605.24286*, 2026.
 
@@ -29,7 +29,7 @@ I work on AI alignment and pacing assessments at [METR](https://metr.org/), an i
 
 [TASTE: Can AI Models Judge AI Safety Research Proposals?](https://assets.claude.com/dd5feddcb3b7d20aadda6af4093ac1fb0c9d419e.pdf). Hasan Baig, Hailey Joren, **Joe Benton**. 2026.
 
-[Mitigating Reward Hacking via Task Representations](https://openreview.net/forum?id=KYN2kU8Mva). Lillian Sun, **Joe Benton**, Eric Easley. *ICML 2026 Workshop on Mechanistic Interpretability*, 2026.
+[Mitigating Reward Hacking via Task Representations](https://openreview.net/forum?id=KYN2kU8Mva). Lillian Sun, **Joe Benton**, Eric Easley. _Advances in Neural Information Processing Systems_, 2026.
 
 [Removing Sandbagging in LLMs by Training with Weak Supervision](https://arxiv.org/abs/2604.22082). Emil Ryd, Henning Bartsch, Julian Stastny, **Joe Benton**, Vivek Hebbar. *International Conference on Machine Learning*, 2026.
 
