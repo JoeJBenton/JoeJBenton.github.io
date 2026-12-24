@@ -73,6 +73,8 @@ I work on AI alignment and pacing assessments at [METR](https://metr.org/), an i
 
 ## Research Blog Posts
 
+[Introducing the Conceptual Reasoning Index](https://alignment.anthropic.com/2026/conceptual-reasoning-index/). Emery Cooper, Caspar Oesterheld, Chi Nguyen, Alex Kastner, **Joe Benton**, Ethan Perez. *Anthropic Alignment Science Blog*, 2026.
+
 [A3: An Automated Alignment Agent for Safety Finetuning](https://alignment.anthropic.com/2026/automated-alignment-agent/). Jifan Zhang, Henry Sleight, **Joe Benton**. *Anthropic Alignment Science Blog*, 2026.
 
 [Towards Training-Time Mitigations for Alignment Faking in RL](https://alignment.anthropic.com/2025/alignment-faking-mitigations/). Johannes Gasteiger, Vlad Mikulik, Hoagy Cunningham, Misha Wagner, Benjamin Wright, Jonathan Uesato, **Joe Benton**, Monte MacDiarmid, Fabien Roger, Evan Hubinger. *Anthropic Alignment Science Blog*, 2025.
