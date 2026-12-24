@@ -27,7 +27,7 @@ I work on AI alignment and pacing assessments at [METR](https://metr.org/), an i
 
 [Efficiently Aligning Language Models with Online Natural Language Feedback](https://arxiv.org/abs/2605.04356). Christine Ye, **Joe Benton**. *arXiv preprint arXiv:2605.04356*, 2026.
 
-[TASTE: Can AI Models Judge AI Safety Research Proposals?](https://assets.claude.com/dd5feddcb3b7d20aadda6af4093ac1fb0c9d419e.pdf). Hasan Baig, Hailey Joren, **Joe Benton**. 2026.
+[TASTE: Can AI Models Judge AI Safety Research Proposals?](https://assets.claude.com/dd5feddcb3b7d20aadda6af4093ac1fb0c9d419e.pdf). Hasan Baig, Hailey Joren, **Joe Benton**. *Anthropic Alignment Science Blog*, 2026.
 
 [Mitigating Reward Hacking via Task Representations](https://openreview.net/forum?id=KYN2kU8Mva). Lillian Sun, **Joe Benton**, Eric Easley. _Advances in Neural Information Processing Systems_, 2026.
 
