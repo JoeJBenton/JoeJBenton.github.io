@@ -19,9 +19,17 @@ I work on AI alignment and pacing assessments at [METR](https://metr.org/), an i
 
 ## Publications
 
+[Diffuse AI Control on Fuzzy Tasks](https://arxiv.org/abs/2606.08892). Mikhail Terekhov, Caglar Gulcehre, Vivek Hebbar, **Joe Benton**. *arXiv preprint arXiv:2606.08892*, 2026.
+
+[Faithfulness as Information Flow: Evaluating and Training Faithful Chain-of-Thought Reasoning](https://arxiv.org/abs/2605.24286). Jinghan Jia, **Joe Benton**, Eric Easley. *arXiv preprint arXiv:2605.24286*, 2026.
+
 [SLEIGHT-Bench: A Benchmark of Evasion Attacks Against Agent Monitors](https://arxiv.org/abs/2605.16626). Elle Najt, Colin Toft, Tyler Tracy, Fabien Roger, **Joe Benton**. *arXiv preprint arXiv:2605.16626*, 2026.
 
 [Efficiently Aligning Language Models with Online Natural Language Feedback](https://arxiv.org/abs/2605.04356). Christine Ye, **Joe Benton**. *arXiv preprint arXiv:2605.04356*, 2026.
+
+[TASTE: Can AI Models Judge AI Safety Research Proposals?](https://assets.claude.com/dd5feddcb3b7d20aadda6af4093ac1fb0c9d419e.pdf). Hasan Baig, Hailey Joren, **Joe Benton**. 2026.
+
+[Mitigating Reward Hacking via Task Representations](https://openreview.net/forum?id=KYN2kU8Mva). Lillian Sun, **Joe Benton**, Eric Easley. *ICML 2026 Workshop on Mechanistic Interpretability*, 2026.
 
 [Removing Sandbagging in LLMs by Training with Weak Supervision](https://arxiv.org/abs/2604.22082). Emil Ryd, Henning Bartsch, Julian Stastny, **Joe Benton**, Vivek Hebbar. *International Conference on Machine Learning*, 2026.
 
@@ -55,9 +63,9 @@ I work on AI alignment and pacing assessments at [METR](https://metr.org/), an i
 
 [Error Bounds for Flow Matching Methods](https://arxiv.org/abs/2305.16860). **Joe Benton**, George Deligiannidis, Arnaud Doucet. _Transactions on Machine Learning Research_, February 2024.
 
-[Alpha-divergence Variational Inference Meets Importance Weighted Auto-Encoders: Methodology and Asymptotics](https://www.jmlr.org/papers/volume24/22-1160/22-1160.pdf). Kamélia Daudel, **Joe Benton**, Yuyang Shi, Arnaud Doucet. _Journal of Machine Learning Research_, 24(243):1−83, 2023.
-
 [Measuring Feature Sparsity in Language Models](https://arxiv.org/abs/2310.07837). Mingyang Deng, Lucas Tao, **Joe Benton**. _NeurIPS 2023 Workshop on Socially Responsible Language Modelling Research_, 2023.
+
+[Alpha-divergence Variational Inference Meets Importance Weighted Auto-Encoders: Methodology and Asymptotics](https://www.jmlr.org/papers/volume24/22-1160/22-1160.pdf). Kamélia Daudel, **Joe Benton**, Yuyang Shi, Arnaud Doucet. _Journal of Machine Learning Research_, 24(243):1−83, 2023.
 
 [A Continuous Time Framework for Discrete Denoising Models](https://papers.nips.cc/paper_files/paper/2022/hash/b5b528767aa35f5b1a60fe0aaeca0563-Abstract-Conference.html). Andrew Campbell, **Joe Benton**, Valentin De Bortoli, Tom Rainforth, George Deligiannidis, Arnaud Doucet. _Advances in Neural Information Processing Systems_, 2022.
 
