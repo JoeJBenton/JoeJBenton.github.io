@@ -27,7 +27,7 @@ I work on AI alignment and pacing assessments at [METR](https://metr.org/), an i
 
 [Efficiently Aligning Language Models with Online Natural Language Feedback](https://arxiv.org/abs/2605.04356). Christine Ye, **Joe Benton**. *arXiv preprint arXiv:2605.04356*, 2026.
 
-[TASTE: Can AI Models Judge AI Safety Research Proposals?](https://assets.claude.com/dd5feddcb3b7d20aadda6af4093ac1fb0c9d419e.pdf). Hasan Baig, Hailey Joren, **Joe Benton**. *Anthropic Alignment Science Blog*, 2026.
+[TASTE: Can AI Models Judge AI Safety Research Proposals?](https://assets.claude.com/dd5feddcb3b7d20aadda6af4093ac1fb0c9d419e.pdf). Hasan Baig, Hailey Joren, **Joe Benton**. *Anthropic Alignment Blog*, 2026.
 
 [Mitigating Reward Hacking via Task Representations](https://openreview.net/forum?id=KYN2kU8Mva). Lillian Sun, **Joe Benton**, Eric Easley. _Advances in Neural Information Processing Systems_, 2026.
 
@@ -73,13 +73,13 @@ I work on AI alignment and pacing assessments at [METR](https://metr.org/), an i
 
 ## Research Blog Posts
 
-[Introducing the Conceptual Reasoning Index](https://alignment.anthropic.com/2026/conceptual-reasoning-index/). Emery Cooper, Caspar Oesterheld, Chi Nguyen, Alex Kastner, **Joe Benton**, Ethan Perez. *Anthropic Alignment Science Blog*, 2026.
+[Introducing the Conceptual Reasoning Index](https://alignment.anthropic.com/2026/conceptual-reasoning-index/). Emery Cooper, Caspar Oesterheld, Chi Nguyen, Alex Kastner, **Joe Benton**, Ethan Perez. *Anthropic Alignment Blog*, 2026.
 
-[A3: An Automated Alignment Agent for Safety Finetuning](https://alignment.anthropic.com/2026/automated-alignment-agent/). Jifan Zhang, Henry Sleight, **Joe Benton**. *Anthropic Alignment Science Blog*, 2026.
+[A3: An Automated Alignment Agent for Safety Finetuning](https://alignment.anthropic.com/2026/automated-alignment-agent/). Jifan Zhang, Henry Sleight, **Joe Benton**. *Anthropic Alignment Blog*, 2026.
 
-[Towards Training-Time Mitigations for Alignment Faking in RL](https://alignment.anthropic.com/2025/alignment-faking-mitigations/). Johannes Gasteiger, Vlad Mikulik, Hoagy Cunningham, Misha Wagner, Benjamin Wright, Jonathan Uesato, **Joe Benton**, Monte MacDiarmid, Fabien Roger, Evan Hubinger. *Anthropic Alignment Science Blog*, 2025.
+[Towards Training-Time Mitigations for Alignment Faking in RL](https://alignment.anthropic.com/2025/alignment-faking-mitigations/). Johannes Gasteiger, Vlad Mikulik, Hoagy Cunningham, Misha Wagner, Benjamin Wright, Jonathan Uesato, **Joe Benton**, Monte MacDiarmid, Fabien Roger, Evan Hubinger. *Anthropic Alignment Blog*, 2025.
 
-[Training Fails to Elicit Subtle Reasoning in Current Language Models](https://alignment.anthropic.com/2025/subtle-reasoning/). Misha Wagner, Fabien Roger, Hoagy Cunningham, Johannes Gasteiger, **Joe Benton**, Vlad Mikulik. *Anthropic Alignment Science Blog*, 2025.
+[Training Fails to Elicit Subtle Reasoning in Current Language Models](https://alignment.anthropic.com/2025/subtle-reasoning/). Misha Wagner, Fabien Roger, Hoagy Cunningham, Johannes Gasteiger, **Joe Benton**, Vlad Mikulik. *Anthropic Alignment Blog*, 2025.
 
 <!-- ## Talks
 
