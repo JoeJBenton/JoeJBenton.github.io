@@ -2,6 +2,7 @@
 permalink: /
 title: ""
 excerpt: "Joe Benton"
+description: "Joe Benton works on AI alignment and pacing assessments at METR. Previously at Anthropic; PhD in Statistics from the University of Oxford."
 author_profile: true
 redirect_from: 
   - /about/

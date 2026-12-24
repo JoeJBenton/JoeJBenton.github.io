@@ -2,6 +2,7 @@
 layout: archive
 title: "Research"
 permalink: /research/
+description: "Research papers and blog posts by Joe Benton, who works on AI alignment and pacing assessments at METR."
 author_profile: true
 ---
 
